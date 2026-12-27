@@ -100,10 +100,8 @@
   .panel-foot{margin-top:14px;background:rgba(232,184,119,.12);border:1px solid var(--panel-line);border-radius:14px;padding:14px 16px;color:var(--hero-soft);font-size:15px}
   .panel-foot b{color:#e8b877;display:inline;font-size:15px}
 
-  .video-box{margin-top:28px;border:2px dashed var(--line);border-radius:20px;background:var(--surface);aspect-ratio:16/9;max-height:520px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px;gap:10px}
-  .video-box .ic{width:60px;height:60px;border-radius:16px;background:var(--green-soft);color:var(--green);display:flex;align-items:center;justify-content:center}
-  .video-box h3{font-size:22px;font-weight:800}
-  .video-box p{color:var(--ink-soft);max-width:46ch}
+  .video-wrap{margin-top:28px;display:flex;justify-content:center}
+  .video-wrap video{width:min(360px,100%);aspect-ratio:480/1048;border-radius:20px;border:1px solid var(--line);background:#000;box-shadow:0 18px 40px rgba(0,0,0,.18)}
 
   .alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .pains{display:grid;gap:16px;margin-top:32px}
@@ -242,13 +240,8 @@
   <div class="wrap">
     <p class="kicker">Veja funcionando</p>
     <h2 id="video-titulo">O Fábio usando o aplicativo, passo a passo</h2>
-    <!-- VÍDEO: bloco reservado. Quando o Fábio gravar a demonstração usando o aplicativo, substituir a div .video-box pelo player/embed. -->
-    <div class="video-box">
-      <span class="ic" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="14" height="14" rx="2.5"/><path d="m16.5 10.5 5-3v9l-5-3"/></svg>
-      </span>
-      <h3>Vídeo demonstrativo em breve</h3>
-      <p>O Fábio ainda vai gravar a demonstração usando o aplicativo. Enquanto isso, logo abaixo você vê exatamente o que ele faz e como funciona.</p>
+    <div class="video-wrap">
+      <video controls playsinline preload="metadata" poster="capa-video.jpg" src="video-calculadora.mp4"></video>
     </div>
   </div>
 </section>
